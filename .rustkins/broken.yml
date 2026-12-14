@@ -1,0 +1,38 @@
+version: 1
+
+name: Demo CI (broken)
+
+on:
+  manual: {}
+
+jobs:
+
+  build:
+
+    image: node:22
+
+    steps:
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build
+        run: npm run build:broken
+
+  test:
+
+    needs:
+      - build
+
+    image: node:22
+
+    steps:
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build
+        run: npm run build
+
+      - name: Run tests
+        run: npm test

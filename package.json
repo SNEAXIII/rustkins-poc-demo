@@ -1,0 +1,16 @@
+{
+  "name": "rustkins-poc-demo",
+  "version": "1.0.0",
+  "description": "Projet Node de démonstration exécuté par le POC Rustkins",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.js",
+    "build:broken": "node src/build-broken.js",
+    "test": "node --test"
+  }
+}
